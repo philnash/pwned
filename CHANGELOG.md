@@ -1,6 +1,14 @@
 # Changelog for `Pwned`
 
-## Ongoing [☰](https://github.com/philnash/pwned/compare/v2.4.0...master)
+## Ongoing [☰](https://github.com/philnash/pwned/compare/v2.4.2...master)
+
+
+## 2.4.2 (December 26, 2026) [☰](https://github.com/philnash/pwned/compare/v2.4.1...v2.4.2)
+
+- Minor updates
+  - Adds Brazilian Portuguese (pt-BR) translations
+  - Adds Rails 8 and Ruby 3.4 up to 4.1 to test matrix
+
 
 ## 2.4.1 (August 29, 2022) [☰](https://github.com/philnash/pwned/compare/v2.4.0...v2.4.1)
 
