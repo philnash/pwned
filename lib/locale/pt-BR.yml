@@ -1,0 +1,5 @@
+pt-BR:
+  errors:
+    messages:
+      not_pwned: "já apareceu em um vazamento de dados e não deve ser usada"
+      pwned_error: "não pôde ser verificada em vazamentos de dados anteriores"
